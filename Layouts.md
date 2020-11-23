@@ -23,7 +23,7 @@ TouchDCS will send a `1` to any currently-connected OSC layout at the address `<
 
 Layouts are configured via .json files. Create new json file and name it whatever you want (e.g. `1337Panel.json`).
 
-> ℹ️ If you need a JSON refresher try [here](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON), or refer to the [sample configurations](Configuration/CustomLayoutConfiguration/)
+> ℹ️ If you need a JSON refresher try [here](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON), or refer to the sample configurations
 
 ### Getting started
 It's advised that you add `"$schema": "../Schema/LayoutConfiguration.json.schema"` to your configuration file to help with type checking.
