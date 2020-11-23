@@ -26,7 +26,7 @@ Layouts are configured via .json files. Create new json file and name it whateve
 > ℹ️ If you need a JSON refresher try [here](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON), or refer to the sample configurations
 
 ### Getting started
-It's advised that you add `"$schema": "../Schema/LayoutConfiguration.json.schema"` to your configuration file to help with type checking.
+It's advised that you add `"$schema": "https://github.com/charliefoxtwo/TouchDCS/blob/main/Configuration/Schema/LayoutConfiguration.json.schema"` to your configuration file to help with type checking.
 
 ### Setting your sync address
 Add your sync address `"syncAddress": "1337Panel"`.
