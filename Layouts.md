@@ -89,7 +89,12 @@ Sometimes, the string that DCS-BIOS outputs for a control might not be particula
     }
 }
 ```
-- `reMap` maps a string received from DCS-BIOS to a different string. This is useful for certain aircraft which return single-character strings to represent stylized characters in a special font (in this case, the Viggen returns `O` in place of a stylized `LB`).
+- `reMap` maps a string received from DCS-BIOS to a different string. This is useful for certain aircraft which return certain characters in strings to represent stylized characters in a special font (in this case, the Viggen returns `O` in place of a stylized `LB`).
+#### A note on encoders
+Encoders seem to work well enough, though since you can't adjust the granularity of them YMMV.
+
+When adding an encoder to a layout, you MUST set the **Value Range** in the TouchOSC editor to `From: -1` and `To: 1`. Otherwise, your encoder will only work going forwards, and not backwards.
+
 # Adding a layout to TouchDCS
 You can put your new config file wherever you want, but it's probably best if you keep your configs together. If you're putting it somewhere new, make sure you add a folder to the general configuration under `osc` -> `configLocations`.
 
