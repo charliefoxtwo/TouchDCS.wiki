@@ -16,7 +16,7 @@ In order for TouchDCS to know which layout you're using, you'll need to send dat
 ### Status
 TouchDCS will send a `1` to any currently-connected OSC layout at the address `<syncAddress>_STATUS`. You can use the TouchOSC LED component in order to give some visual indication when your device is connected. Using our previous example, your LED should have the OSC address `/1337Panel_STATUS`.
 
-> ℹ️ TouchDCS will **NOT** send a 0 if the active configuration has changed or the device has disconnected. As such, you may not find this to be very useful.
+> ⚠️ TouchDCS will **NOT** send a 0 if the active configuration has changed or the device has disconnected. As such, you may not find this to be very useful.
 
 
 # Configuring a layout
