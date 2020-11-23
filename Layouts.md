@@ -1,7 +1,7 @@
 # Creating a new layout
 Use the TouchOSC editor to create a new layout. Tips:
  - when creating a new component, you must set the OSC configuration in the editor
-   - if possible, name it the same as the DCS-BIOS control (e.g, the control `IAS_EU` should have an OSC address of `/IAS_EU`). If this is not possible (maybe because you have multiple controls for a single bios component) see [Configuring a layout](#Configuring a layout) for more information.
+   - if possible, name it the same as the DCS-BIOS control (e.g, the control `IAS_EU` should have an OSC address of `/IAS_EU`). If this is not possible (maybe because you have multiple controls for a single bios component) see [Configuring a layout](#configuring-a-layout) for more information.
  - behavior of TouchOSC "rotaries" appears to be hit and miss, for me at least. The rotary seems to constantly reset itself to 0 when no data is applied.
 
 # Adding a sync button
