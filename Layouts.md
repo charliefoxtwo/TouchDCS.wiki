@@ -80,7 +80,7 @@ Or if you want to step through a rotary or other axis-type control, try this one
 ```
 - `fixedStepOverride` Most axis-esque controls in DCS-BIOS have values from 0-65535. This tells DCS-BIOS how much to increase/decrease by.
 
-### Remapping string outputs
+#### Remapping string outputs
 Sometimes, the string that DCS-BIOS outputs for a control might not be particularly useful. In these cases, you can tell TouchDCS to remap that string to something slightly more useful.
 ```json
 {
