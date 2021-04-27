@@ -8,7 +8,6 @@ This document will cover some common use cases you may encounter when creating y
 ### Core to all components
 
 For all components, you'll have to specify the DCS-BIOS control that the component should interact with. You can do this under the **Messages** section on the right sidebar.
-[01-core-01-messagespanel.png]()
 
 TouchDCS only cares about OSC messages. As such, you may delete the default MIDI messages that are created for any component.
 
