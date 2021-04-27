@@ -82,8 +82,6 @@ Labels can receive string output from DCS-BIOS.
 
 You'll need to add a new OSC **Message**, and then disable the **Send** functionality - this will only receive data from DCS-BIOS.
 
-[04-label-01-messages.png]()
-
 ## Advanced customization
 
 ### LEDs
