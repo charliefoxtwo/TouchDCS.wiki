@@ -1,6 +1,6 @@
 ## Welcome to the TouchDCS wiki!
 
-> New here? Check out [Installation](Installation)
+> New here? Check out [Getting Started](Getting-Started)
 >
 > Having issues? Check out [Troubleshooting](Troubleshooting)
 
